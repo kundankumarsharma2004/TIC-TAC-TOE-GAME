@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+      <div class="msg-container hide">
+        <p id="msg">winner</p>
+        <button id="new-btn">New Game</button>
+    </div>
+    <div class="format">
+    <main>
+        <h1>Tic-Tac-Toe Game</h1>
+
+        <div class="game-mode">
+          <label for="mode">Select Game Mode:</label>
+          <select id="mode">
+            <option value="pvp">Player vs Player</option>
+            <option value="pvc">Player vs Computer</option>
+          </select>
+        </div>
+
+        <div class="player-inputs">
+          <input type="text" id="playerO" placeholder="PLAYER1 NAME" />
+          <input type="text" id="playerX" placeholder="PLAYER2 NAME" />
+          <button id="start-btn">Start Game</button>
+        </div>
+
+        <div class="container">
+          <div class="game">
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+            <button class="box"></button>
+          </div>
+        </div>
+          <div class="reset-container">
+            <button id="reset-btn">Reset Game</button>
+          </div>
+
+         <div class="msg-container hide" id="msg-container">
+          <p id="msg">Player X wins!</p>
+          <button id="new-btn">New Game</button>
+        </div>
+  </div>
+
+    </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
